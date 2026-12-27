@@ -1,6 +1,13 @@
 # Lab-10
 Лабораторная работа №10
 
+![Python](https://img.shields.io/badge/python-3-blue)
+![Educational project](https://img.shields.io/badge/kind-educational%20project-blue)
+![License](https://img.shields.io/badge/license-not%20specified-lightgrey)
+
+![Social preview](assets/social-preview.png)
+
+
 Голосовой ассистент.
 
 **Задание**
@@ -30,3 +37,31 @@
  
 Голосовые модели для VOSK: https://alphacephei.com/vosk/models  
 О создании голосовых ассистентов: https://temofeev.ru/info/articles/sozdanie-golosovogo-assistenta-na-python-chast-1/
+
+## Содержание
+
+- [Установка](#установка)
+- [Использование](#использование)
+- [Лицензия](#лицензия)
+
+## Установка
+
+Нужны пакеты из `requirements.txt` (vosk, pyaudio, pyttsx3, requests), микрофон и модель Vosk.
+
+```bash
+git clone https://github.com/NotAFatalist/Lab-10.git
+cd Lab-10
+python -m pip install -r requirements.txt
+```
+
+## Использование
+
+```bash
+python assistant.py
+```
+
+Без микрофона можно запустить текстовый режим: `python assistant.py --text`.
+
+## Лицензия
+
+Учебная работа. Исходный репозиторий — [ITMOPython-2022/Lab-10](https://github.com/ITMOPython-2022/Lab-10); лицензия в нём не заявлена, поэтому этот форк не перелицензирует чужой код.

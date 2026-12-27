@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Lab-10 — Python laboratory work 10"
+authors:
+  - name: NotAFatalist
+repository-code: "https://github.com/NotAFatalist/Lab-10"
+url: "https://github.com/NotAFatalist/Lab-10"
+version: 1.0.0
+date-released: 2026-12-27
